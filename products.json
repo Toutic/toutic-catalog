@@ -1666,5 +1666,44 @@
   "status": "Expédié par le fournisseur",
   "desc": "Le tableau anti-stress : tu dessines au pinceau d'eau, le trait apparaît noir, puis s'efface tout seul en séchant. Zéro encre, zéro déchet, on recommence à l'infini. Le gadget zen qui détox de l'écran.",
   "img": "https://ae-pic-a1.aliexpress-media.com/kf/H0ee4b14a949b4f5fbba2f8ad3197f463M.jpg"
+ },
+ {
+  "id": "rideau-lumineux-led",
+  "name": "Rideau lumineux LED (3 × 3 m)",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "49,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le mur qui transforme une chambre : 300 LED en cascade, blanc chaud, 8 modes de scintillement, la lumière de fond des vidéos cosy. 531 avis vérifiés, 5/5.",
+  "fourn": "Ilumere",
+  "lien": "https://ilumere.com/products/lights-net",
+  "img": "https://cdn.shopify.com/s/files/1/1031/6090/6112/files/var1-ilumere.webp",
+  "priceUsd": "34,99 $"
+ },
+ {
+  "id": "huile-a-levres-tintee",
+  "name": "Huile à lèvres teintée Soft Pinch",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "34,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "L'huile à lèvres teintée devenue virale : brillance hydratante qui tient des heures, la teinte poutiner en un passage. 2736 avis vérifiés, 4,7/5.",
+  "fourn": "Rare Beauty",
+  "lien": "https://www.rarebeauty.com/products/soft-pinch-tinted-lip-oil",
+  "img": "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-serenity-1440x1952.jpg",
+  "priceUsd": "24,00 $"
+ },
+ {
+  "id": "echarpe-chauffante-usb",
+  "name": "Écharpe chauffante USB",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "64,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "L'écharpe qui chauffe vraiment : filaire USB, 3 niveaux de chaleur, tissu thermal lavable, le cou au chaud du stop au boulot. 76 avis vérifiés, 5/5.",
+  "fourn": "Naturwide",
+  "lien": "https://naturwide.de/products/heated-scarf-usb-washable",
+  "img": "https://cdn.shopify.com/s/files/1/0864/6773/9978/files/7_d461aef4-aded-4879-ac69-43d187817b77.png",
+  "priceUsd": "44,90 $"
  }
 ]
