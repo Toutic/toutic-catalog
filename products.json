@@ -1731,5 +1731,31 @@
   "fourn": "Pajama Village",
   "status": "Expédié par le fournisseur",
   "type": "physical"
+ },
+ {
+  "id": "pistolet-massage-mini-naticore",
+  "name": "Pistolet de massage mini 4 têtes",
+  "desc": "Le mini pistolet de massage pour les courbatures : 4 têtes, percussion en profondeur, il tient dans un sac. 60 avis vérifiés, 4,9/5.",
+  "price": "57,99 €",
+  "priceUsd": "39,99 $",
+  "cat": "Tech",
+  "img": "https://cdn.shopify.com/s/files/1/0974/8565/2257/files/naticore-mini-massage-gun-red.png",
+  "lien": "https://www.naticorefitness.com/products/mini-massage-gun-deep-tissue-percussion-4-attachments",
+  "fourn": "NATICORE Fitness",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
+ },
+ {
+  "id": "compresseur-pneus-portable-garvee",
+  "name": "Compresseur de pneus portable sans fil",
+  "desc": "Le compresseur sans fil qui regonfle une roue nimporte où : 150 PSI, batterie 4000 mAh, manomètre digital, arrêt automatique et lampe LED intégrée. 140 avis vérifiés, 4,8/5.",
+  "price": "69,99 €",
+  "priceUsd": "47,99 $",
+  "cat": "Tech",
+  "img": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp969qx4qt.jpg",
+  "lien": "https://www.garvee.com/products/garvee-wireless-tire-inflator-150psi-portable-pae-33wrc6ag",
+  "fourn": "GARVEE",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
  }
 ]
