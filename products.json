@@ -1760,15 +1760,12 @@
  {
   "id": "plaque-spotify-personnalisee-led",
   "name": "Plaque Spotify personnalisée avec LED",
-  "desc": "La plaque vitrine de TA chanson : ton titre, ton artiste, ta photo, gravés en acrylique avec veilleuse LED intégrée. Le cadeau personnalisé le plus demandé. 146 avis vérifiés, 4,6/5.",
-  "price": "15,99 €",
-  "priceUsd": "36,95 $",
+  "type": "physical",
   "cat": "Déco",
-  "img": "https://cdn.shopify.com/s/files/1/0669/1858/0511/files/customizable-spotify-photo-music-plaque-night-light-best-seller-143692.jpg",
-  "lien": "https://customizablelove.co/products/customspotifyplaque",
-  "fourn": "Customizable Love",
+  "price": "15,99 €",
   "status": "Expédié par le fournisseur",
-  "type": "physical"
+  "desc": "La plaque vitrine de TA chanson : ton titre, ton artiste, ta photo, gravés en acrylique avec veilleuse LED intégrée. Le cadeau personnalisé le plus demandé. 146 avis vérifiés, 4,6/5.",
+  "img": "https://cdn.shopify.com/s/files/1/0669/1858/0511/files/customizable-spotify-photo-music-plaque-night-light-best-seller-143692.jpg"
  },
  {
   "id": "clips-cables-magnetiques-x12",
