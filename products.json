@@ -605,14 +605,14 @@
   },
   {
     "id": "lampe-lune-levitante",
-    "name": "Lampe lune lévitante 3D avec charge sans fil et lueur RGB",
+    "name": "Lampe lune lévitante 3D avec lueur LED",
     "type": "physical",
     "cat": "Déco",
-    "price": "29,99 €",
+    "price": "54,99 €",
     "status": "Expédié par le fournisseur",
-    "desc": "Une lune 3D qui flotte au-dessus de sa base par lévitation magnétique, avec lueur RGB et charge sans fil intégrée. 71 avis vérifiés, 4,5/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0008/5894/7642/files/00_black_wireless_hero.jpg",
-    "pop": 71
+    "desc": "Une lune 3D qui flotte au-dessus de sa base par lévitation magnétique, lueur LED apaisante. 34 avis vérifiés, 4,6/5.",
+    "img": "https://cdn.shopify.com/s/files/1/0474/4164/1635/files/imgi_81_SuspendedWirelessChargingTableLamp_10.jpg",
+    "pop": 34
   },
   {
     "id": "grip-telephone-mini-paillete",
