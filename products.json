@@ -952,10 +952,11 @@
     "name": "Mug auto-mélangeur électrique avec écran température",
     "type": "physical",
     "cat": "Tech",
-    "price": "29,99 €",
+    "price": "38,99 €",
     "status": "Expédié par le fournisseur",
-    "desc": "Le mug viral TikTok : il mélange tout seul ton café, chocolat chaud ou thé, avec affichage de la température. 380-400 ml, sans effort. 268 avis vérifiés, 4,6/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0754/7417/4270/files/Sdb30a57e5d914bf5bd067dff1b5155e61.webp"
+    "desc": "Le mug viral TikTok : il mélange tout seul ton café, chocolat chaud ou thé, avec affichage de la température. 380 ml, sans effort. 50 avis vérifiés, 4,9/5.",
+    "img": "https://cdn.shopify.com/s/files/1/0264/9902/2914/files/1B68D5F9-5E8A-4FB3-9A07-F1BDB1E33A1F.jpg",
+    "pop": 50
   },
   {
     "id": "sac-banane-techwear",
