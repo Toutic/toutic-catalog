@@ -1851,5 +1851,44 @@
   "fourn": "STONE BOY",
   "status": "Expédié par le fournisseur",
   "type": "physical"
+ },
+ {
+  "id": "coussin-chauffant-massant-garvee",
+  "name": "Coussin chauffant massant XL",
+  "desc": "Le gros coussin qui débloque le dos : 60 x 90 cm, 3 niveaux de chaleur + 4 moteurs de massage, arrêt auto après 2 h. 1486 avis vérifiés, 4,8/5.",
+  "price": "62,99 €",
+  "priceUsd": "42,99 $",
+  "cat": "Déco",
+  "img": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81FzO47HgOL._AC_SL1500.jpg",
+  "lien": "https://www.garvee.com/products/garvee-electric-heating-pad-with-massager-4-motors-grey-pho-0zv7nmen",
+  "fourn": "GARVEE",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
+ },
+ {
+  "id": "lampe-lecture-cou",
+  "name": "Lampe de lecture portée cou",
+  "desc": "La lampe que tu portes au cou : 3 couleurs, 6 intensités, bras flexibles qui éclairent ta page sans réveiller personne à côté. Rechargeable. 263 avis vérifiés, 4,9/5.",
+  "price": "25,99 €",
+  "priceUsd": "17,99 $",
+  "cat": "Tech",
+  "img": "https://cdn.shopify.com/s/files/1/0676/8214/0396/files/Upgraded-LED-Neck-Reading-Light-3-Colors-6-Brightness-Adjustable-Rechargeable-Book-Light-Bed-Bendable-Arms-Eye-Caring-Long-Lasting-Perfect-for-Reading-Kn_b53b92c2-06dc-40b9-8204-088c72051.jpg",
+  "lien": "https://gazily.net/products/upgraded-led-neck-reading-light-3-colors-6-brightness-adjustable-rechargeable-book-light-for-reading-in-bed-bendable-arms-eye-caring-long-lasting-perfect-for-reading-knitting-repairing",
+  "fourn": "GAZILY",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
+ },
+ {
+  "id": "support-tel-voiture-magnetique",
+  "name": "Support téléphone voiture magnétique",
+  "desc": "Le téléphone qui se colle en une seconde : aimant ultra fort type MagSafe, rotation 360°, tient même sur les pavés. 116 avis vérifiés, 4,9/5.",
+  "price": "34,99 €",
+  "priceUsd": "23,99 $",
+  "cat": "Tech",
+  "img": "https://cdn.shopify.com/s/files/1/0582/9984/2769/files/1-1_69cc2dd2-9768-431e-a1db-fed19e3bc0f9.jpg",
+  "lien": "https://toughon.com/products/tough-on-universal-magsafe-magnetic-car-mount-phone-holder-black-for-all-smartphones",
+  "fourn": "Tough On",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
  }
 ]
