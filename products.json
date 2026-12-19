@@ -1916,5 +1916,31 @@
   "fourn": "Maestri House",
   "status": "Expédié par le fournisseur",
   "type": "physical"
+ },
+ {
+  "id": "ring-light-trepied-mybat",
+  "name": "Ring light trépied : le kit TikTok complet",
+  "desc": "Lumière LED à 3 températures sur trépied extensible jusqu'à 1,83 m, support téléphone et télécommande incluse. Le studio TikTok en une boîte. 69 avis vérifiés, 4,8/5.",
+  "price": "50,99 €",
+  "priceUsd": "34,99 $",
+  "cat": "Tech",
+  "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/ring-light-trepied-mybat.png",
+  "lien": "https://www.mybat.com/products/72-inch-selfie-ring-light-tripod-stand-72-inch-spotlight",
+  "fourn": "MyBat Pro",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
+ },
+ {
+  "id": "stylo-3d-basse-temp",
+  "name": "Stylo 3D basse température",
+  "desc": "Dessine dans l'air : stylo 3D à basse température (zéro brûlure), 10 bobines de filament, gabarits et cahier de motifs inclus. On dessine une idée, elle sort en 3D. 976 avis vérifiés, 4,8/5.",
+  "price": "38,99 €",
+  "priceUsd": "26,95 $",
+  "cat": "Tech",
+  "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/stylo-3d-basse-temp.png",
+  "lien": "https://kids-dreams.com/products/low-temperature-3d-pen-set-for-kids-safe-diy-stem-drawing-kit",
+  "fourn": "Kids Dreams",
+  "status": "Expédié par le fournisseur",
+  "type": "physical"
  }
 ]
