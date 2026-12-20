@@ -2120,5 +2120,44 @@
     "fourn": "Kiddie Corner (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "appareil-photo-instantane-jadens",
+    "name": "Appareil photo instantané JADENS",
+    "desc": "Appareil photo + imprimante intégrée : photo prise, photo imprimée en quelques secondes, sans encre. Selfie et vidéo 1080p inclus. 154 avis 4,6.",
+    "price": "43,99",
+    "priceUsd": 29.99,
+    "cat": "Tech",
+    "img": "img/appareil-photo-instantane-jadens.jpg",
+    "lien": "https://jadens.com/products/kids-instant-camera-printer-1080p-selfie-video-gift-for-ages-3-12-purple?variant=44458102849675",
+    "fourn": "JADENS (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "pot-plante-levitant-bonsai",
+    "name": "Pot à plante lévitant air bonsai",
+    "desc": "Le pot qui flotte en l'air et tourne tout seul au-dessus de sa base magnétique : l'objet le plus clip de la catégorie déco. Prise EU. 23 avis 4,7.",
+    "price": "80,99",
+    "priceUsd": 55.99,
+    "cat": "Déco",
+    "img": "img/pot-plante-levitant-bonsai.webp",
+    "lien": "https://www.that-organized-home.com/products/air-bonsai-flower-pot?variant=41375465242679",
+    "fourn": "That Organized Home (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "horloge-disque-vinyle",
+    "name": "Horloge murale disque vinyle",
+    "desc": "Une vraie horloge murale découpée dans un disque de vinyle : look rétro studio, silencieuse, l'objet qui fait toute une chambre. 115 avis 4,8.",
+    "price": "50,99",
+    "priceUsd": 34.99,
+    "cat": "Déco",
+    "img": "img/horloge-disque-vinyle.png",
+    "lien": "https://shopmoderny.com/products/vinyl-record-clock?variant=48259001516273",
+    "fourn": "Moderny (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
