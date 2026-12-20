@@ -9,7 +9,10 @@
     "desc": "Le cube affiche l'heure, la météo, tes photos et des animations qui semblent flotter dans l'air. Effet hologramme, tout pilotable, sur le bureau ou dans la voiture.",
     "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/cube-holographique-3d.jpg",
     "pop": 60,
-    "drop_at": "2026-12-08T19:00:00Z"
+    "drop_at": "2026-12-08T19:00:00Z",
+    "fourn": "GeekMagic (shop.geekmagic.cc, site officiel)",
+    "lien": "https://shop.geekmagic.cc/",
+    "price_usd": 29.43
   },
   {
     "id": "lampe-astronaute-3en1",
@@ -171,7 +174,10 @@
     "price": "73,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le X08, un best-seller des écouteurs sans fil abordables, version noire.",
-    "img": "https://cdn.shopify.com/s/files/1/0587/4053/9452/files/img_v3_0214l_b9d780ef-1325-412d-b6f6-c9cbf197ee0g.png"
+    "img": "https://cdn.shopify.com/s/files/1/0587/4053/9452/files/img_v3_0214l_b9d780ef-1325-412d-b6f6-c9cbf197ee0g.png",
+    "fourn": "TAGRY (tagrystore.com, site officiel)",
+    "lien": "https://tagrystore.com/",
+    "price_usd": 49.99
   },
   {
     "id": "ecouteurs-lampe-torche",
@@ -458,7 +464,10 @@
     "price": "139,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Bonnet tricot unisexe avec masque intégré, la pièce forte d'une tenue techwear.",
-    "img": "https://cdn.shopify.com/s/files/1/0941/7696/9081/files/mens-techwear-knit-cap-punk-mask-streetwear-hat-4341967.webp"
+    "img": "https://cdn.shopify.com/s/files/1/0941/7696/9081/files/mens-techwear-knit-cap-punk-mask-streetwear-hat-4341967.webp",
+    "fourn": "ATLAS 1",
+    "lien": null,
+    "price_usd": 95.0
   },
   {
     "id": "chaine-taille-metal",
@@ -489,7 +498,10 @@
     "price": "28,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le bonnet basique essentiel, broderie Redeye.",
-    "img": "https://cdn.shopify.com/s/files/1/0875/9682/6936/files/redeye-essentials-beanie.png"
+    "img": "https://cdn.shopify.com/s/files/1/0875/9682/6936/files/redeye-essentials-beanie.png",
+    "fourn": "Redeye Clothing Company",
+    "lien": null,
+    "price_usd": 20.0
   },
   {
     "id": "collier-coeur-punk",
@@ -612,7 +624,10 @@
     "status": "Expédié par le fournisseur",
     "desc": "Une lune 3D qui flotte au-dessus de sa base par lévitation magnétique, lueur LED apaisante. 34 avis vérifiés, 4,6/5.",
     "img": "https://cdn.shopify.com/s/files/1/0474/4164/1635/files/imgi_81_SuspendedWirelessChargingTableLamp_10.jpg",
-    "pop": 34
+    "pop": 34,
+    "fourn": "The LitLamps",
+    "lien": null,
+    "price_usd": 34.99
   },
   {
     "id": "grip-telephone-mini-paillete",
@@ -865,7 +880,10 @@
     "price": "1,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Imprimante mini Bluetooth qui imprime photos, notes et stickers depuis ton téléphone, sans encre ni recharge. Le gadget viral des lycéens. 100 avis vérifiés, 4,8/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0801/4361/4182/files/01_hero_567a07b5-1f32-4119-bd6d-cb54ed326981.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0801/4361/4182/files/01_hero_567a07b5-1f32-4119-bd6d-cb54ed326981.jpg",
+    "fourn": "AliExpress (item 3256807287129013)",
+    "lien": null,
+    "price_usd": 0.99
   },
   {
     "id": "bandeau-ecouteurs-sommeil",
@@ -885,7 +903,10 @@
     "price": "62,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Manette sans fil qui s'étire autour de ton téléphone : joystick, gâchettes et boutons pour jouer comme sur console, Android et iOS. Marque GameSir.",
-    "img": "https://cdn.shopify.com/s/files/1/0735/6170/2707/files/EDA010057801B.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0735/6170/2707/files/EDA010057801B.jpg",
+    "fourn": "GameSir (site officiel)",
+    "lien": null,
+    "price_usd": 49.99
   },
   {
     "id": "balaclava-beanie-techwear",
@@ -925,7 +946,10 @@
     "price": "77,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Casque sans fil 3 modes avec son surround 7.1, drivers 53 mm, éclairage RGB et micro anti-bruit, multi-plateformes. Marque Redragon, 104 avis vérifiés, 4,6/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0012/4957/4961/files/RedragonH510PRO3-ModeRGBGamingHeadset_1.png"
+    "img": "https://cdn.shopify.com/s/files/1/0012/4957/4961/files/RedragonH510PRO3-ModeRGBGamingHeadset_1.png",
+    "fourn": "Redragon (site officiel)",
+    "lien": null,
+    "price_usd": 69.99
   },
   {
     "id": "projecteur-mini-hy300",
@@ -945,7 +969,10 @@
     "price": "58,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "La montre digitale vintage iconique, bracelet acier, look Y2K intemporel. Vendue par le MoMA Design Store de New York.",
-    "img": "https://cdn.shopify.com/s/files/1/0623/7962/2630/files/0d30a96c-510d-4e1d-873c-30d60dd59dff.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0623/7962/2630/files/0d30a96c-510d-4e1d-873c-30d60dd59dff.jpg",
+    "fourn": "Casio (site officiel)",
+    "lien": null,
+    "price_usd": 40.0
   },
   {
     "id": "mug-auto-melangeur-led",
@@ -956,7 +983,10 @@
     "status": "Expédié par le fournisseur",
     "desc": "Le mug viral TikTok : il mélange tout seul ton café, chocolat chaud ou thé, avec affichage de la température. 380 ml, sans effort. 50 avis vérifiés, 4,9/5.",
     "img": "https://cdn.shopify.com/s/files/1/0264/9902/2914/files/1B68D5F9-5E8A-4FB3-9A07-F1BDB1E33A1F.jpg",
-    "pop": 50
+    "pop": 50,
+    "fourn": "LASTOP DEALS",
+    "lien": null,
+    "price_usd": 24.99
   },
   {
     "id": "sac-banane-techwear",
@@ -1006,7 +1036,10 @@
     "price": "49,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le dragon qui crache une flamme LED réaliste : la lampe virale qui fait réagir tout le monde. Effet flamme rouge, parfait sur un bureau. 1459 avis vérifiés, 4,9/5.",
-    "img": "https://cdn.shopify.com/s/files/1/1066/8736/5460/files/dragonbreathlamp-variant-firebreath-red.png"
+    "img": "https://cdn.shopify.com/s/files/1/1066/8736/5460/files/dragonbreathlamp-variant-firebreath-red.png",
+    "fourn": "OnlyViralFinds",
+    "lien": null,
+    "price_usd": 33.0
   },
   {
     "id": "enceinte-bluetooth-doss",
@@ -1026,7 +1059,10 @@
     "price": "41,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le hoodie oversize à col roulé ninja, style techwear japonais, matière douce et broderie travaillée. 362 avis vérifiés, 4,7/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0968/5454/0605/files/3444820128.webp"
+    "img": "https://cdn.shopify.com/s/files/1/0968/5454/0605/files/3444820128.webp",
+    "fourn": "TheFashionFever",
+    "lien": null,
+    "price_usd": 26.76
   },
   {
     "id": "pack-wallpapers-gundam-4k",
@@ -1176,7 +1212,10 @@
     "price": "64,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "L'écran LED pilotable par appli : pixel art, animations, horloge, texte défilant. Ta pixel art animée au mur, mode musique. 10 avis vérifiés, 5/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0721/2397/3794/files/zipp-39847064371452.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0721/2397/3794/files/zipp-39847064371452.jpg",
+    "fourn": "Furn Mivo",
+    "lien": null,
+    "price_usd": 41.99
   },
   {
     "id": "pack-luts-cinema",
@@ -1196,7 +1235,10 @@
     "price": "46,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Des pieds au chaud tout l hiver : batterie rechargeable 2200 mAh incluse, semelle chauffante en fibre de carbone, jusqu a 4-5 h de chaleur par charge.",
-    "img": "https://cdn.shopify.com/s/files/1/0960/1889/1018/files/Hikesoul-Heated-Socks-Carbon-Fiber-Heating-Rechargeable-Battery-Powered-5.webp"
+    "img": "https://cdn.shopify.com/s/files/1/0960/1889/1018/files/Hikesoul-Heated-Socks-Carbon-Fiber-Heating-Rechargeable-Battery-Powered-5.webp",
+    "fourn": "Hikesoul",
+    "lien": null,
+    "price_usd": 29.99
   },
   {
     "id": "mini-frigo-cosmetiques",
@@ -1216,7 +1258,10 @@
     "price": "26,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Pieds au chaud pendant tes sessions gaming ou tes devoirs : tapis USB branche-sur-PC, chauffe doux et réglable, housse douce amovible. Marque spécialiste du matériel d'hiver. 100 avis vérifiés, 4,6/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0008/5894/7642/files/01_gray_foot_warmer_at_desk_hero.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0008/5894/7642/files/01_gray_foot_warmer_at_desk_hero.jpg",
+    "fourn": "Lilys Closet",
+    "lien": null,
+    "price_usd": 16.89
   },
   {
     "id": "collier-chaine-cuban",
@@ -1286,7 +1331,10 @@
     "price": "60,49 €",
     "status": "Expédié par le fournisseur",
     "desc": "Petit, pliable, avec caméra HD 720P et retour vidéo WiFi sur ton téléphone : 3 batteries incluses pour jusqu à 30 min de vol, maintien d altitude pour les débutants.",
-    "img": "https://www.4drc.com/cdn/shop/products/8_bc1429f0-3e84-45eb-b135-156e0567a1ea.jpg"
+    "img": "https://www.4drc.com/cdn/shop/products/8_bc1429f0-3e84-45eb-b135-156e0567a1ea.jpg",
+    "fourn": "4DRC (site officiel)",
+    "lien": null,
+    "price_usd": 38.9
   },
   {
     "id": "gourde-frost-buddy-32oz",
@@ -1326,7 +1374,10 @@
     "price": "82,49 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le plaid chauffant qui finit les soirées canapé : 10 niveaux de chaleur, minuteur d'arrêt auto, lavable en machine, chauffe en quelques minutes. Le best-seller de l'hiver. 6600 avis vérifiés, 4,9/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_961730cf7e2a1bd0.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_961730cf7e2a1bd0.jpg",
+    "fourn": "GARVEE",
+    "lien": null,
+    "price_usd": 52.99
   },
   {
     "id": "pack-5000-sfx",
@@ -1346,7 +1397,10 @@
     "price": "36,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Les pieds au chaud tout l'hiver : pantoufles en peluche qui se branchent en USB, trois niveaux de chaleur. Le must à la maison quand il fait froid dehors. 28 avis vérifiés, 4,8/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0178/9896/3044/files/irQRVVFYYrFvlcLcxP.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0178/9896/3044/files/irQRVVFYYrFvlcLcxP.jpg",
+    "fourn": "Belro (belroshop.com)",
+    "lien": "https://belroshop.com/",
+    "price_usd": 24.97
   },
   {
     "id": "machine-popcorn-retro",
@@ -1356,7 +1410,10 @@
     "price": "81,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le look stand de fête foraine version mini : jusqu'à 12 tasses de pop-corn à l'air chaud, sans huile, pour les soirées film et gaming. Mesurette incluse. 7485 avis vérifiés, 4,2/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0651/1833/9135/files/41cq6tkXGUL._AC_SL1500.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0651/1833/9135/files/41cq6tkXGUL._AC_SL1500.jpg",
+    "fourn": "Nostalgia (retail US, Home Depot)",
+    "lien": null,
+    "price_usd": 30.0
   },
   {
     "id": "diffuseur-flamme-aroma",
@@ -1377,7 +1434,10 @@
     "status": "Expédié par le fournisseur",
     "desc": "Tes yeux te remercient : il filtre la lumière bleue des écrans pendant les sessions gaming ou les révisions, verres polycarbonate résistants, anti-fatigue oculaire. Lot de 2. 193 avis vérifiés, 4,5/5.",
     "img": "https://cdn.shopify.com/s/files/1/1031/7735/5599/files/S9e01567a469947a4a0594eb422b3bca66.webp",
-    "pop": 193
+    "pop": 193,
+    "fourn": "SmartPicksActive",
+    "lien": null,
+    "price_usd": 19.0
   },
   {
     "id": "aspirateur-bureau-chouette",
@@ -1427,7 +1487,10 @@
     "price": "65,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Toute ton enfance gaming dans la poche : console rétro R36S, 20 000+ jeux préinstallés (GBA, SNES, PS1 et plus), écran IPS 3,5\", autonomie longue, format poche. Best-seller des cadeaux gamers.",
-    "img": "https://cdn.shopify.com/s/files/1/0549/0710/9473/files/H1e94d9afd5244262b3144a977a761a9aC.webp"
+    "img": "https://cdn.shopify.com/s/files/1/0549/0710/9473/files/H1e94d9afd5244262b3144a977a761a9aC.webp",
+    "fourn": "Old Arcade (oldarcade.store) R36S",
+    "lien": "https://oldarcade.store/",
+    "price_usd": 49.99
   },
   {
     "id": "distributeur-croquettes-auto",
@@ -1457,7 +1520,10 @@
     "price": "73,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "La fête foraine à la maison : machine à barbe à papa compacte qui transforme le sucre ou tes bonbons durs préférés en filaments de nuage. Facile à nettoyer, parfaite pour les soirées et les anniversaires. Modèle classique best-seller.",
-    "img": "https://cdn.shopify.com/s/files/1/0173/8181/8422/files/IO_DCCM00101_1.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0173/8181/8422/files/IO_DCCM00101_1.jpg",
+    "fourn": "Dash - StoreBound (site officiel)",
+    "lien": null,
+    "price_usd": 39.99
   },
   {
     "id": "cadenas-empreinte-digitale",
@@ -1517,7 +1583,10 @@
     "price": "59,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "La routine peau du soir montée d'un cran : masque LED 7 modes, 10 minutes posé et c'est fait. L'objet skincare le plus vu sur TikTok cette année. 396 avis vérifiés, 4,9/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0712/5971/7898/files/just-like-a-spa-led-beauty-face-mask-photon-therapy-7-in-1-led-face-mask-1254316856.png"
+    "img": "https://cdn.shopify.com/s/files/1/0712/5971/7898/files/just-like-a-spa-led-beauty-face-mask-photon-therapy-7-in-1-led-face-mask-1254316856.png",
+    "fourn": "Foreverlily (AliExpress item 3256808226394358)",
+    "lien": null,
+    "price_usd": 38.12
   },
   {
     "id": "mini-gaufrier-dash",
@@ -1537,7 +1606,10 @@
     "price": "9,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "L'ambiance gaming dans ta voiture : bande flexible 3 m qui se glisse sous le tableau de bord, branchée en USB, lueur bleue du soir. 406 avis vérifiés, 4,7/5.",
-    "img": "https://cdn.shopify.com/s/files/1/1027/2217/5305/files/S75dd54a8039c4b2eb34a93f272f45c19s.webp"
+    "img": "https://cdn.shopify.com/s/files/1/1027/2217/5305/files/S75dd54a8039c4b2eb34a93f272f45c19s.webp",
+    "fourn": "Digital Dreamz",
+    "lien": null,
+    "price_usd": 6.21
   },
   {
     "id": "pinces-cheveux-mat-x5",
@@ -1597,7 +1669,10 @@
     "price": "31,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le froid dehors, le téléphone qui répond quand même : gants thermiques déperlants, bouts des doigts tactiles, paume antidérapante. 321 avis vérifiés, 4,5/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0008/5894/7642/products/winter-thermal-gloves-waterproof-touchscreen-design-611509.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0008/5894/7642/products/winter-thermal-gloves-waterproof-touchscreen-design-611509.jpg",
+    "fourn": "PUPU",
+    "lien": null,
+    "price_usd": 19.99
   },
   {
     "id": "boucles-antibruit-loop",
@@ -1677,7 +1752,10 @@
     "price": "8,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "Le mur qui transforme une chambre : 300 LED en cascade, blanc chaud, 8 modes de scintillement, la lumière de fond des vidéos cosy. 531 avis vérifiés, 5/5.",
-    "img": "https://cdn.shopify.com/s/files/1/1031/6090/6112/files/var1-ilumere.webp"
+    "img": "https://cdn.shopify.com/s/files/1/1031/6090/6112/files/var1-ilumere.webp",
+    "fourn": "Ilumere",
+    "lien": "https://ilumere.com/products/lights-net",
+    "price_usd": 34.99
   },
   {
     "id": "huile-a-levres-tintee",
@@ -1687,7 +1765,10 @@
     "price": "34,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "L'huile à lèvres teintée devenue virale : brillance hydratante qui tient des heures, la teinte poutiner en un passage. 2736 avis vérifiés, 4,7/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-serenity-1440x1952.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-serenity-1440x1952.jpg",
+    "fourn": "Rare Beauty",
+    "lien": "https://www.rarebeauty.com/products/soft-pinch-tinted-lip-oil",
+    "price_usd": 24.0
   },
   {
     "id": "echarpe-chauffante-usb",
@@ -1697,7 +1778,10 @@
     "price": "25,99 €",
     "status": "Expédié par le fournisseur",
     "desc": "L'écharpe qui chauffe vraiment : filaire USB, 3 niveaux de chaleur, tissu thermal lavable, le cou au chaud du stop au boulot. 35 avis vérifiés, 4,9/5.",
-    "img": "https://cdn.shopify.com/s/files/1/0887/8266/8103/files/image_-_2025-10-27T234147.423.jpg"
+    "img": "https://cdn.shopify.com/s/files/1/0887/8266/8103/files/image_-_2025-10-27T234147.423.jpg",
+    "fourn": "Zyre",
+    "lien": null,
+    "price_usd": 13.99
   },
   {
     "id": "boule-disco-lumineuse",
@@ -1707,7 +1791,10 @@
     "cat": "Déco",
     "img": "https://cdn.shopify.com/s/files/1/0050/2212/2102/products/e56f48ccf96c5587c8e49a4bee9c2092.jpg",
     "status": "Expédié par le fournisseur",
-    "type": "physical"
+    "type": "physical",
+    "fourn": "AliExpress (item 3256806982211981)",
+    "lien": null,
+    "price_usd": 3.99
   },
   {
     "id": "pyjama-noel-renne-famille",
@@ -1727,7 +1814,10 @@
     "cat": "Tech",
     "img": "https://cdn.shopify.com/s/files/1/0974/8565/2257/files/naticore-mini-massage-gun-red.png",
     "status": "Expédié par le fournisseur",
-    "type": "physical"
+    "type": "physical",
+    "fourn": "NATICORE Fitness",
+    "lien": "https://www.naticorefitness.com/products/mini-massage-gun-deep-tissue-percussion-4-attachments",
+    "price_usd": 39.99
   },
   {
     "id": "compresseur-pneus-portable-garvee",
@@ -1737,7 +1827,10 @@
     "cat": "Tech",
     "img": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp969qx4qt.jpg",
     "status": "Expédié par le fournisseur",
-    "type": "physical"
+    "type": "physical",
+    "fourn": "AliExpress (item 3256810569632765)",
+    "lien": null,
+    "price_usd": 8.39
   },
   {
     "id": "trepi-tel-flexible-octopus",
@@ -1747,7 +1840,10 @@
     "cat": "Tech",
     "img": "https://cdn.shopify.com/s/files/1/0982/6929/9015/files/HTB1VnVco6nD8KJjSspbq6zbEXXaI.webp",
     "status": "Expédié par le fournisseur",
-    "type": "physical"
+    "type": "physical",
+    "fourn": "SmartPicksWorld",
+    "lien": null,
+    "price_usd": 18.99
   },
   {
     "id": "rideau-occultant-thermique-joydeco",
@@ -1757,7 +1853,10 @@
     "cat": "Déco",
     "img": "https://cdn.shopify.com/s/files/1/0678/5089/5675/files/1-21_9f8c0fc5-17fc-474e-8524-27cb78848b32.jpg",
     "status": "Expédié par le fournisseur",
-    "type": "physical"
+    "type": "physical",
+    "fourn": "Joydeco",
+    "lien": "https://joydeco.com/products/mason-triple-weave-blackout-curtain",
+    "price_usd": 9.99
   },
   {
     "id": "plaque-spotify-personnalisee-led",
@@ -1837,7 +1936,8 @@
     "lien": "https://cotsoco.us/products/cotsoco-eye-massager-with-heat-birthday-gifts-for-women-heated-eye-mask-with-bluetooth-music-relax-reduce-strain-dark-circles-and-improve-sleep-gift-for-mom-dad-women-men",
     "fourn": "Cotsoco",
     "status": "Expédié par le fournisseur",
-    "type": "physical"
+    "type": "physical",
+    "price_usd": 45.99
   },
   {
     "id": "rasoir-anti-bouloches-electrique",
