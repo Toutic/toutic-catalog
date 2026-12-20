@@ -1981,5 +1981,44 @@
     "fourn": "Robotime Online",
     "status": "Expédié par le fournisseur",
     "type": "physical"
+  },
+  {
+    "id": "portefeuille-rfid-zifold",
+    "name": "Portefeuille RFID Zifold",
+    "desc": "Portefeuille slim anti-piratage RFID : tes cartes cliquées, ton argent protégé. 342 avis 5/5, le classique de la catégorie.",
+    "price": "57,99",
+    "priceUsd": 39.99,
+    "cat": "Mode",
+    "img": "img/portefeuille-rfid-zifold.webp",
+    "lien": "https://zifold.com/products/wallet?variant=54843409072455",
+    "fourn": "Zifold (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "puzzle-1000-quokka",
+    "name": "Puzzle 1000 pièces Quokka",
+    "desc": "Puzzle 1000 pièces haut de gamme : pièces épaisses, image très nette, 56 avis 5/5. L'activité d'une soirée d'hiver, la fin encadrée sur un mur.",
+    "price": "35,99",
+    "priceUsd": 24.99,
+    "cat": "Déco",
+    "img": "img/puzzle-1000-quokka.jpg",
+    "lien": "https://quokka.com/products/1000-pcs-jigsaw-puzzle-for-adults-cruise-vistas?variant=45527850746055",
+    "fourn": "Quokka (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "ballon-boxe-bureau",
+    "name": "Ballon de boxe de bureau",
+    "desc": "Ballon de boxe à ventouse pour le bureau : se dégonfle pas, rebondit à chaque coup, le défouloir qui fait rire toute la maison. 84 avis 4,5.",
+    "price": "57,99",
+    "priceUsd": 39.9,
+    "cat": "Déco",
+    "img": "img/ballon-boxe-bureau.png",
+    "lien": "https://kiddie-corner.com/products/punchpal?variant=58534154011005",
+    "fourn": "Kiddie Corner (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
