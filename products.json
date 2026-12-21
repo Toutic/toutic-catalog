@@ -2159,5 +2159,44 @@
     "fourn": "Moderny (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "mini-piano-calculatrice",
+    "name": "Mini calculatrice piano",
+    "desc": "Une mini calculatrice en forme de piano rétro : touches mécaniques qui cliquent, look candy rose, le gadget de bureau scolaire le plus demandé du moment.",
+    "price": "18,99",
+    "priceUsd": 12.9,
+    "cat": "Tech",
+    "img": "img/mini-piano-calculatrice.jpg",
+    "lien": "https://chicchoi.com/products/mini-piano-calculator?variant=45572233461933",
+    "fourn": "ChicChoi (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "stylo-nettoyage-airpods",
+    "name": "Stylo nettoyage AirPods 3-en-1",
+    "desc": "Le stylo 3-en-1 qui rend à vos écouteurs leur son d'origine : pointe métallique pour les recoins, brosse souple pour la grille, mousse pour le boîtier. 31 avis 5/5 chez Hygadget.",
+    "price": "14,49",
+    "priceUsd": 9.99,
+    "cat": "Tech",
+    "img": "img/stylo-nettoyage-airpods.jpg",
+    "lien": "https://hygadget.com/products/hybuds-pen?variant=44327593115948",
+    "fourn": "Hygadget (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "coussin-nuage-puff",
+    "name": "Coussin nuage puff géant",
+    "desc": "Un gros coussin-nuage hyper moelleux en forme de puff, hypoallergénique et maintien cervical : l'objet déco qui transforme un canapé ou un lit. 51 avis 4,9 chez TokyoHome.",
+    "price": "86,99",
+    "priceUsd": 59.99,
+    "cat": "Déco",
+    "img": "img/coussin-nuage-puff.jpg",
+    "lien": "https://tokyoheya.com/products/cloud-shaped-puff-pillow-pineapple-shaped-pillow-home-use-single-person-high-resilience-fluffy-pillow-core-cervical-support-pillow?variant=48891899773183",
+    "fourn": "TokyoHome (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
