@@ -2240,5 +2240,44 @@
     "fourn": "Digitnow (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "cadre-photo-numerique-wifi",
+    "name": "Cadre photo numérique WiFi 10,1 pouces",
+    "desc": "Un cadre photo tactile qui reçoit les photos et vidéos de toute la famille via une application, avec 16 Go de mémoire, rotation automatique et mode portrait ou paysage. Connexion WiFi 2,4 GHz.",
+    "price": "101,99",
+    "priceUsd": 69.99,
+    "cat": "Tech",
+    "img": "img/cadre-photo-numerique-wifi.jpg",
+    "lien": "https://dragontouch.com/products/10-1-wifi-touch-screen-digital-picture-frame?variant=46712218484914",
+    "fourn": "Dragon Touch (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "hydropulseur-portable-usmile-c30",
+    "name": "Hydropulseur portable usmile C30",
+    "desc": "Un hydropulseur dentaire sans fil avec buses rotatives à 360°, quatre Intensités et jusqu'à 95 jours d'autonomie. Compact et rechargeable, il se glisse facilement dans une trousse de toilette.",
+    "price": "89,99",
+    "priceUsd": 62.49,
+    "cat": "Tech",
+    "img": "img/hydropulseur-portable-usmile-c30.jpg",
+    "lien": "https://usmile.us/products/usmile-c30-cordless-water-flosser-portable-oral-irrigator?variant=47170099708082",
+    "fourn": "usmile (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "micro-cravate-sans-fil-neewer-km23",
+    "name": "Micro-cravate sans fil NEEWER KM23",
+    "desc": "Un kit avec deux micros émetteurs à fixation magnétique et un récepteur USB-C pour enregistrer des voix claires sur téléphone, tablette ou ordinateur. Réduction de bruit, bonnettes anti-vent et jusqu'à 8 heures d'autonomie.",
+    "price": "64,99",
+    "priceUsd": 44.99,
+    "cat": "Tech",
+    "img": "img/micro-cravate-sans-fil-neewer-km23.jpg",
+    "lien": "https://neewer.com/products/neewer-km23-wireless-lavalier-microphone-kit-for-usb-c-66605706?variant=49889854685377",
+    "fourn": "NEEWER (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
