@@ -2279,5 +2279,44 @@
     "fourn": "NEEWER (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "tapis-shaggy-garvee",
+    "name": "Tapis shaggy tie-dye 183 x 274 cm",
+    "desc": "Un grand tapis shaggy tout doux, teinture tie-dye marron, lavable en machine et antidérapant : le moelleux qui change tout un salon ou une chambre. 583 avis 4,8 chez GARVEE.",
+    "price": "85,99",
+    "priceUsd": 58.99,
+    "cat": "Déco",
+    "img": "img/tapis-shaggy-garvee.jpg",
+    "lien": "https://www.garvee.com/products/garvee-shag-area-rug-6x9-brown-washable-bedroom-phk-389wxxnl?variant=52458025222457",
+    "fourn": "GARVEE (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "jouet-laser-automatique-chat",
+    "name": "Jouet laser automatique ROJECO",
+    "desc": "Un jouet laser automatique qui fait tourner le point tout seul et s'éteint après le jeu : les félins s'occupent, le canapé respire. 455 avis 4,6 chez SmartPet.",
+    "price": "26,99",
+    "priceUsd": 17.98,
+    "cat": "Tech",
+    "img": "img/jouet-laser-automatique-chat.jpg",
+    "lien": "https://smartpet.top/products/rojeco-automatic-cat-toys-interactive-smart-teasing-pet-led-laser-indoor-cat-toy-accessories-handheld-electronic-cat-toy-for-dog?variant=46934201467189",
+    "fourn": "SmartPet (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "etiqueteuse-bluetooth-jadens-d110",
+    "name": "Étiqueteuse bluetooth JADENS D110",
+    "desc": "L'étiqueteuse bluetooth de poche pour tout ranger : fournitures, câbles, boîtes de conservation. Finition rose, rechargeable et sans encre. 534 avis 5/5 chez JADENS.",
+    "price": "39,99",
+    "priceUsd": 26.99,
+    "cat": "Tech",
+    "img": "img/etiqueteuse-bluetooth-jadens-d110.png",
+    "lien": "https://jadens.com/products/label-maker-machine-with-tape-d110?variant=42857448734859",
+    "fourn": "JADENS (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
