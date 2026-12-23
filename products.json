@@ -2318,5 +2318,44 @@
     "fourn": "JADENS (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "pull-noel-snoopy",
+    "name": "Pull de Noël Snoopy",
+    "desc": "Le pull de Noël qui fait rire la famille : tricot gris clair, motif Snoopy sous licence officielle Peanuts, coupé unisexe. Taille S en ligne, autres tailles à la demande. Chez Ardene, boutique mode établie depuis 1982.",
+    "price": "45,99",
+    "priceUsd": 31.43,
+    "cat": "Mode",
+    "img": "img/pull-noel-snoopy.jpg",
+    "lien": "https://ardene.com/products/snoopy-ugly-christmas-sweater-light-grey-6b-ap37479-11?variant=67442211455347",
+    "fourn": "Ardene (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "espresso-portable-cafelffe",
+    "name": "Machine à espresso portable 3-en-1 Cafelffe",
+    "desc": "Un espresso partout, sans prise : compatible capsules Nespresso, Dolce Gusto et café moulu, avec mousseur à lait intégré. Parfaite pour le bureau, le camping ou les longs trajets. 5 avis 5/5, variante noire disponible.",
+    "price": "61,99",
+    "priceUsd": 42.28,
+    "cat": "Tech",
+    "img": "img/espresso-portable-cafelffe.jpg",
+    "lien": "https://www.cafelffe.com/products/cafelffe-3-in-1-portable-espresso-machine-mk-501?variant=49399529242899",
+    "fourn": "Cafelffe (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "etageres-murales-chat-fukumaru",
+    "name": "Étagères murales chat FUKUMARU 3-en-1",
+    "desc": "Un parcours d'escalade mural pour les félins : perchoirs, griffoir et hamac réarrangeables, ça occupe le chat et libère le sol. 613 avis 4,5 chez FUKUMARU, la marque virale des réseaux.",
+    "price": "86,99",
+    "priceUsd": 59.99,
+    "cat": "Déco",
+    "img": "img/etageres-murales-chat-fukumaru.jpg",
+    "lien": "https://fukumarupet.com/products/fukumaru-cat-wall-shelves-3-in-1?variant=42604355223630",
+    "fourn": "FUKUMARU (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
