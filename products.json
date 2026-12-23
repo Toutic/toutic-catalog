@@ -481,13 +481,13 @@
   },
   {
     "id": "bonnet-y2k-crane",
-    "name": "Bonnet Y2K crâne avec porte-clés",
+    "name": "Bonnet Y2K crâne",
     "type": "physical",
     "cat": "Mode",
     "price": "4,99 €",
     "status": "Expédié par le fournisseur",
-    "desc": "Bonnet tricot avec motif crâne et son porte-clés assorti.",
-    "img": "https://cdn.shopify.com/s/files/1/1017/1881/9142/files/Sa0ea134c007f43ff80143b43685fd861s.webp",
+    "desc": "Bonnet tricot épais avec motif crâne, style streetwear Y2K.",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/bonnet-y2k-crane.jpg",
     "pop": 115
   },
   {
