@@ -2357,5 +2357,44 @@
     "fourn": "FUKUMARU (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "ecran-portable-arzopa-a1",
+    "name": "Écran portable Arzopa A1 15,6 pouces",
+    "desc": "Ton second écran tient dans ton sac. Un second écran Full HD de 15,6 pouces pour étendre ton PC ou ta console partout. USB-C, HDMI et pied multi-angle intégré, dans un format léger à glisser dans un sac.",
+    "price": "116,99",
+    "priceUsd": 79.99,
+    "cat": "Gaming",
+    "img": "img/ecran-portable-arzopa-a1.png",
+    "lien": "https://www.arzopa.com/products/a1-15-6-fhd-1080p-portable-monitor?variant=47987853295779",
+    "fourn": "Arzopa (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "ecouteurs-traducteur-timekettle-m3",
+    "name": "Écouteurs traducteur Timekettle M3",
+    "desc": "Parle dans une autre langue sans sortir ton téléphone. Des écouteurs qui traduisent la conversation dans 43 langues en ligne, avec des packs hors ligne pour certaines langues. Réduction de bruit active, musique et appels inclus.",
+    "price": "144,99",
+    "priceUsd": 99.0,
+    "cat": "Tech",
+    "img": "img/ecouteurs-traducteur-timekettle-m3.jpg",
+    "lien": "https://www.timekettle.co/products/timekettle-m3-language-translator-earbuds-s?variant=49296230383847",
+    "fourn": "Timekettle (Shopify)",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "liseuse-kobo-clara-bw",
+    "name": "Liseuse Kobo Clara BW",
+    "desc": "Des milliers de livres dans une seule main. Une liseuse de 6 pouces avec écran E Ink Carta 1300, 16 Go de stockage et étanchéité IPX8. ComfortLight PRO pour lire confortablement, le soir comme en déplacement.",
+    "price": "233,99",
+    "priceUsd": 159.99,
+    "cat": "Tech",
+    "img": "img/liseuse-kobo-clara-bw.png",
+    "lien": "https://ereader.kobo.com/en-us/products/kobo-clara-bw?variant=42080118407222",
+    "fourn": "Rakuten Kobo (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
