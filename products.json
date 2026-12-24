@@ -2435,5 +2435,35 @@
     "fourn": "Govee (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "sac-transport-chat-fukumaru",
+    "name": "Sac de transport souple rose pour petit chat ou chien",
+    "desc": "Un sac de transport souple rose pour les petits compagnons, avec ouvertures sur le dessus et le côté, fenêtres en maille, poches de rangement, sangle de sécurité et coussin lavable. Dimensions : 43 × 25 × 28 cm.",
+    "price": "65,99",
+    "cat": "Mode",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/sac-transport-chat-fukumaru.jpg",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "fontaine-eau-7l-fukumaru",
+    "name": "Fontaine à eau 7 L pour chat et chien",
+    "desc": "Une fontaine de 7 L pour chat et chien, avec circulation continue et eau filtrée. Démontable et nettoyable, elle garde de l'eau à disposition dans la maison.",
+    "price": "45,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/fontaine-eau-7l-fukumaru.jpg",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "hamac-mural-chat-fukumaru",
+    "name": "Hamac mural pour chat en bois",
+    "desc": "Un couchage mural pour chat avec structure en bois et tissu doux, qui lui offre un endroit surélevé pour se reposer tout en libérant de la place au sol.",
+    "price": "37,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/hamac-mural-chat-fukumaru.jpg",
+    "status": "disponible",
+    "type": "product"
   }
 ]
