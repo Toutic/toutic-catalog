@@ -2444,7 +2444,8 @@
     "cat": "Mode",
     "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/sac-transport-chat-fukumaru.jpg",
     "status": "disponible",
-    "type": "product"
+    "type": "product",
+    "livraison": "Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer."
   },
   {
     "id": "fontaine-eau-7l-fukumaru",
@@ -2454,7 +2455,8 @@
     "cat": "Tech",
     "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/fontaine-eau-7l-fukumaru.jpg",
     "status": "disponible",
-    "type": "product"
+    "type": "product",
+    "livraison": "Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer."
   },
   {
     "id": "hamac-mural-chat-fukumaru",
@@ -2464,6 +2466,7 @@
     "cat": "Déco",
     "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/hamac-mural-chat-fukumaru.jpg",
     "status": "disponible",
-    "type": "product"
+    "type": "product",
+    "livraison": "Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer."
   }
 ]
