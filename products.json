@@ -2396,5 +2396,44 @@
     "fourn": "Rakuten Kobo (Shopify)",
     "status": "disponible",
     "type": "product"
+  },
+  {
+    "id": "stream-deck-mini-elgato",
+    "name": "Stream Deck Mini Elgato",
+    "desc": "Six touches LCD personnalisables pour lancer tes raccourcis, contrôler ton stream ou ton montage. Compact, il se pose sur un bureau et se configure sur PC ou Mac.",
+    "price": "69,99",
+    "priceUsd": 49.99,
+    "cat": "Gaming",
+    "img": "img/stream-deck-mini-elgato.jpg",
+    "lien": "https://www.elgato.com/us/en/p/stream-deck-mini",
+    "fourn": "Elgato",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "camera-insta360-go-3s",
+    "name": "Caméra Insta360 GO 3S 64 Go",
+    "desc": "Une caméra 4K miniature qui se fixe presque partout. Version Cosmic Black 64 Go avec Action Pod à écran tactile, aimant, support pivotant et clip pour filmer sans les mains.",
+    "price": "379,99",
+    "priceUsd": 279.99,
+    "cat": "Tech",
+    "img": "img/camera-insta360-go-3s.jpg",
+    "lien": "https://store.insta360.com/product/go-3s?c=3120",
+    "fourn": "Insta360",
+    "status": "disponible",
+    "type": "product"
+  },
+  {
+    "id": "lampe-govee-classic-h1741",
+    "name": "Lampe Govee Table Lamp Classic H1741",
+    "desc": "Une lampe d'appoint sans fil qui change d'ambiance en un geste. Couleurs RGBIC, blanc réglable, 72 scènes et synchronisation musicale, avec batterie rechargeable pour la déplacer où tu veux.",
+    "price": "109,99",
+    "priceUsd": 79.99,
+    "cat": "Maison",
+    "img": "img/lampe-govee-classic-h1741.png",
+    "lien": "https://us.govee.com/products/black-cordless-led-table-lamp?variant=67991560290489",
+    "fourn": "Govee (Shopify)",
+    "status": "disponible",
+    "type": "product"
   }
 ]
