@@ -2501,5 +2501,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Expédition depuis l’Allemagne. Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer. Garantie 2 ans et retours possibles sous 30 jours."
+  },
+  {
+    "id": "souris-logitech-pop-mouse-rose",
+    "name": "Souris sans fil Logitech POP Mouse Rose",
+    "desc": "Une souris sans fil au design arrondi, avec clics silencieux, molette SmartWheel et bouton emoji personnalisable. Bluetooth, jusqu’à 3 appareils, autonomie annoncée jusqu’à 24 mois avec une pile AA. Récepteur Logi Bolt non inclus.",
+    "price": "47,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/souris-logitech-pop-mouse-rose.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer. Récepteur Logi Bolt non inclus."
+  },
+  {
+    "id": "lampe-govee-table-lamp-2",
+    "name": "Lampe connectée Govee Table Lamp 2",
+    "desc": "Une lampe d’appoint connectée avec 16 millions de couleurs et plus de 64 scènes. Commande tactile, minuterie et modes musicaux pour changer d’ambiance.",
+    "price": "79,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/lampe-govee-table-lamp-2.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Préparation sous 1 jour, livraison en France annoncée sous 2 à 7 jours. Frais de port et suivi à confirmer. Retours possibles sous 30 jours."
+  },
+  {
+    "id": "kit-led-govee-tv-backlight-3-lite-32",
+    "name": "Kit LED Govee TV Backlight 3 Lite 32 pouces",
+    "desc": "Un kit LED RGBICW pour TV 32 pouces, avec caméra et correction fisheye pour synchroniser les couleurs avec l’image. Prise européenne, application Govee Home et modes musicaux. Compatible avec jusqu’à 7 accessoires DreamView.",
+    "price": "79,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/kit-led-govee-tv-backlight-3-lite-32.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Préparation sous 1 jour, livraison en France annoncée sous 2 à 7 jours. Frais de port et suivi à confirmer. Retours possibles sous 30 jours."
   }
 ]
