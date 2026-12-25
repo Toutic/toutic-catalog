@@ -2468,5 +2468,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer."
+  },
+  {
+    "id": "manette-8bitdo-ultimate-2c",
+    "name": "Manette 8BitDo Ultimate 2C Wireless Controller Mint",
+    "desc": "Une manette sans fil pour PC et Android, avec sticks et gâchettes à effet Hall, boutons R4/L4 remappables et connexion 2,4 GHz 1000 Hz ou filaire. Batterie 480 mAh, jusqu’à 19 h en 2,4 GHz ou 32 h en Bluetooth selon le fabricant. Dimensions : 147 × 103 × 61,4 mm ; poids : 217,5 g. Windows 10 ou supérieur et Android 9 ou supérieur requis.",
+    "price": "43,99",
+    "cat": "Gaming",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/manette-8bitdo-ultimate-2c.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la Chine, avec un délai indicatif de 15 à 20 jours. Livraison en France possible, avec frais de port supplémentaires. Suivi à confirmer. D’éventuels droits de douane et taxes d’importation peuvent être à la charge du client."
+  },
+  {
+    "id": "emetteur-bluetooth-airfly-pro-2",
+    "name": "Émetteur Bluetooth Twelve South AirFly Pro 2 Silver",
+    "desc": "Un émetteur Bluetooth avec prise jack 3,5 mm pour écouter sans fil sur un écran de vol, une console de jeu ou une chaîne stéréo. Il permet de connecter deux casques en même temps, avec une autonomie annoncée de 25 h par le fabricant et une recharge en USB-C.",
+    "price": "86,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/emetteur-bluetooth-airfly-pro-2.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer. D’éventuels droits de douane et taxes d’importation peuvent être à la charge du client."
+  },
+  {
+    "id": "chargeur-ugreen-nexode-100w",
+    "name": "Chargeur UGREEN Nexode 100W GaN 4 ports",
+    "desc": "Un chargeur GaN de 100 W avec 3 ports USB-C et 1 port USB-A, pour recharger plusieurs appareils à la fois. Modèle avec prise européenne, garanti 2 ans, avec retours possibles sous 30 jours.",
+    "price": "63,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/chargeur-ugreen-nexode-100w.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis l’Allemagne. Livraison en France possible, avec frais de port supplémentaires. Délai et suivi à confirmer. Garantie 2 ans et retours possibles sous 30 jours."
   }
 ]
