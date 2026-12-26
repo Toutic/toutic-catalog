@@ -2534,5 +2534,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Préparation sous 1 jour, livraison en France annoncée sous 2 à 7 jours. Frais de port et suivi à confirmer. Retours possibles sous 30 jours."
+  },
+  {
+    "id": "support-vertical-ugreen-20471",
+    "name": "Support vertical UGREEN pour ordinateur portable en aluminium",
+    "desc": "Un support vertical en aluminium pour ordinateur portable jusqu’à 15,6 pouces. Largeur réglable et patins antidérapants pour garder l’écran debout et libérer de la place sur le bureau.",
+    "price": "33,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/support-vertical-ugreen-20471.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison en France possible. Délai, frais de port et suivi à confirmer. Essai 30 jours et garantie 2 ans annoncés par le fabricant."
+  },
+  {
+    "id": "casque-corsair-hs35-v2-carbon",
+    "name": "Casque gaming filaire Corsair HS35 v2 Multi-plateforme Carbon",
+    "desc": "Un casque filaire stéréo compatible PC, Mac, consoles et mobile via jack 3,5 mm. Haut-parleurs à aimants néodyme de 50 mm, microphone omnidirectionnel flexible et commandes de volume et de sourdine sur l’oreillette. Arceau souple, oreillettes rotatives et coussinets en tissu doux. Version stéréo, sans adaptateur USB surround.",
+    "price": "63,99",
+    "cat": "Gaming",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/casque-corsair-hs35-v2-carbon.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison estimée du 1er au 4 janvier 2027 lors du contrôle du 26 décembre 2026. Frais de port et suivi à confirmer. Retours gratuits sous 60 jours. Version stéréo, sans adaptateur USB surround."
+  },
+  {
+    "id": "neon-govee-h61d3-3m",
+    "name": "Néon LED connecté Govee Neon Rope Light 2 blanc, 3 m",
+    "desc": "Un néon LED RGBIC de 3 m pour dessiner des formes lumineuses et changer l’ambiance d’une pièce. Pilotage via Govee Home, Matter, Alexa et Google Home, avec 64 scènes dynamiques et 12 modes musicaux. Référence H61D3301.",
+    "price": "89,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/neon-govee-h61d3-3m.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition sous 1 jour ouvré et livraison en France annoncée sous 2 à 7 jours. Frais de port et suivi à confirmer. Retours possibles sous 30 jours."
   }
 ]
