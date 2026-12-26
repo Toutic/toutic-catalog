@@ -2567,5 +2567,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Expédition sous 1 jour ouvré et livraison en France annoncée sous 2 à 7 jours. Frais de port et suivi à confirmer. Retours possibles sous 30 jours."
+  },
+  {
+    "id": "casque-soundcore-space-one-noir",
+    "name": "Casque Bluetooth soundcore Space One noir à réduction de bruit",
+    "desc": "Un casque Bluetooth à réduction de bruit adaptative et mode transparence, avec détection du port et commandes sur l’oreillette. Modèle Space One A3035G11, version standard et non Pro.",
+    "price": "149,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/casque-soundcore-space-one-noir.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison en France annoncée sous 3 à 7 jours ouvrés lors du contrôle du 26 décembre 2026. Retours et remboursement sous 30 jours, rétractation sous 14 jours et garantie fabricant 18 mois annoncés. Frais de port et suivi à confirmer."
+  },
+  {
+    "id": "souris-razer-deathadder-essential-noire",
+    "name": "Souris gaming filaire Razer DeathAdder Essential noire",
+    "desc": "Une souris filaire ergonomique avec capteur optique 6 400 DPI, cinq boutons Hyperesponse et logo Razer rétroéclairé vert. Référence RZ01-03850100-R3M1, version noire.",
+    "price": "69,99",
+    "cat": "Gaming",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/souris-razer-deathadder-essential-noire.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison fournisseur gratuite, estimée du 4 au 6 janvier 2027 lors du contrôle du 26 décembre 2026. Retours acceptés jusqu’au 14 janvier 2027 pour les commandes passées entre le 16 novembre et le 31 décembre 2026. Suivi à confirmer."
+  },
+  {
+    "id": "panneaux-govee-glide-hexa-10",
+    "name": "Panneaux LED modulaires Govee Glide Hexa, paquet de 10",
+    "desc": "Dix panneaux LED modulaires RGBIC à assembler en formes libres, avec segments multicolores indépendants, application Govee Home, commande vocale et effets génératifs. Modèle H6061, compatible Alexa et Google Assistant.",
+    "price": "219,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/panneaux-govee-glide-hexa-10.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison gratuite en France, expédition sous 1 jour ouvré puis livraison annoncée sous 2 à 6 jours ouvrés lors du contrôle du 26 décembre 2026. Stock faible affiché mais commande possible. Garantie satisfait ou remboursé sous 30 jours."
   }
 ]
