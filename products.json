@@ -2600,5 +2600,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Livraison gratuite en France, expédition sous 1 jour ouvré puis livraison annoncée sous 2 à 6 jours ouvrés lors du contrôle du 26 décembre 2026. Stock faible affiché mais commande possible. Garantie satisfait ou remboursé sous 30 jours."
+  },
+  {
+    "id": "chargeur-ugreen-magflow-2-en-1-qi2-25w",
+    "name": "Chargeur sans fil magnétique UGREEN MagFlow 2-en-1 Qi2 25 W",
+    "desc": "Un chargeur pliable qui recharge un iPhone jusqu’à 25 W et des AirPods jusqu’à 5 W. Support réglable de 0° à 70°, câble USB-C vers USB-C de 1 m inclus. Référence 55960. Bloc secteur non inclus.",
+    "price": "55,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/chargeur-ugreen-magflow-2-en-1-qi2-25w.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison estimée sous 5 jours lors du contrôle du 27 décembre 2026. Frais de port et suivi à confirmer. Essai 30 jours et garantie 2 ans annoncés par UGREEN."
+  },
+  {
+    "id": "manette-8bitdo-micro-verte",
+    "name": "Mini manette 8BitDo Micro verte Bluetooth et USB",
+    "desc": "Une mini manette verte avec connexion Bluetooth ou USB, compatible Switch, Android et Raspberry Pi selon la fiche du fabricant. Variante verte, pas la version bleue.",
+    "price": "45,99",
+    "cat": "Gaming",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/manette-8bitdo-micro-verte.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Stock faible affiché lors du contrôle du 27 décembre 2026. Expédition généralement sous 48 h après paiement et livraison en France annoncée sous 24/72 h. Frais de port et suivi à confirmer. Rétractation sous 14 jours, retour à la charge de l’acheteur."
+  },
+  {
+    "id": "chargeur-ugreen-nexode-air-65w-gris",
+    "name": "Chargeur UGREEN Nexode Air 65 W GaN à prise pliable, gris sidéral",
+    "desc": "Un chargeur compact GaN de 65 W avec prise pliable et un port USB-C. Câble USB-C vers USB-C de 100 W inclus. Référence 45115, coloris Gris sidéral.",
+    "price": "44,99",
+    "cat": "Tech",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/chargeur-ugreen-nexode-air-65w-gris.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Livraison estimée sous 5 jours lors du contrôle du 27 décembre 2026. Frais de port et suivi à confirmer. Essai 30 jours et garantie 2 ans annoncés par UGREEN."
   }
 ]
