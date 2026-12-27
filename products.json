@@ -2633,5 +2633,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Livraison estimée sous 5 jours lors du contrôle du 27 décembre 2026. Frais de port et suivi à confirmer. Essai 30 jours et garantie 2 ans annoncés par UGREEN."
+  },
+  {
+    "id": "hippers-hello-kitty-friends-sanrio",
+    "name": "Figurine Hippers Hello Kitty & Friends Sanrio en blind box",
+    "desc": "Une figurine Hippers Hello Kitty & Friends à collectionner dans une blind box de 6 modèles + 1 secret. Le modèle est choisi au hasard, avec un risque de doublon.",
+    "price": "21,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/hippers-hello-kitty-friends-sanrio.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "smiski-under-construction",
+    "name": "Figurine Smiski Under Construction phosphorescente en blind box",
+    "desc": "Une figurine Smiski Under Construction phosphorescente, avec ses outils de chantier, dans une blind box de 6 modèles + 1 secret. Le modèle est choisi au hasard, avec un risque de doublon.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-under-construction.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "porte-cle-smiski-reflector-charms",
+    "name": "Porte-clé Smiski Reflector Charms réfléchissant",
+    "desc": "Un porte-clé Smiski réfléchissant qui brille lorsqu’il est éclairé, avec mousqueton et plaque logo. 6 modèles à collectionner, choisis au hasard, avec un risque de doublon.",
+    "price": "14,99",
+    "cat": "Mode",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/porte-cle-smiski-reflector-charms.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
   }
 ]
