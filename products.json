@@ -2699,5 +2699,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "smiski-serie-2",
+    "name": "Figurine Smiski série 2 en blind box",
+    "desc": "La série 2 de Smiski fait son retour avec 6 figurines à collectionner + 1 secrète. Blind box au hasard, avec un risque de doublon.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-serie-2.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "hippers-funbarus-serie-2",
+    "name": "Figurine Hippers Funbarus série 2 en blind box",
+    "desc": "Six nouveaux compagnons Hippers Funbarus à collectionner : Axolotl, Chat, Koala, Singe, Homard ou Phoque, avec un modèle secret. Blind box au hasard, avec un risque de doublon.",
+    "price": "21,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/hippers-funbarus-serie-2.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "animal-bakery",
+    "name": "Figurine Animal Bakery en blind box",
+    "desc": "Une collection de 6 figurines qui associe des animaux à des produits de boulangerie, dont le melon pan. Blind box surprise, avec 1 chance sur 144 de trouver le modèle secret selon le fournisseur.",
+    "price": "17,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/animal-bakery.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
   }
 ]
