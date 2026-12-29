@@ -2765,5 +2765,27 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "smiski-strap-serie-4",
+    "name": "Smiski Strap série 4 en blind box",
+    "desc": "Mini-figurine Smiski dans une capsule avec attache pour sac ou trousse. Blind box : 6 modèles + 1 secret, modèle aléatoire et doublons possibles. La figurine est phosphorescente et brille dans l’obscurité.",
+    "price": "15,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-strap-serie-4.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "sonny-angel-my-bestie-case-rose",
+    "name": "Étui Sonny Angel My Bestie Case rose à motifs cœurs",
+    "desc": "Étui de transport rose transparent à motifs cœurs pour figurine Sonny Angel, avec sangle intérieure de maintien et anneau pour l’accrocher à un sac ou une trousse. Dimensions fournisseur : env. L50 × H110 × P40 mm. Matériaux : PVC, polyester, nylon, alliage de zinc et fer. Figurine non incluse.",
+    "price": "19,99",
+    "cat": "Mode",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/sonny-angel-my-bestie-case-rose.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
   }
 ]
