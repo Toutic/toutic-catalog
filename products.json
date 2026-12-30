@@ -2820,5 +2820,41 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Expédition depuis la France."
+  },
+  {
+    "id": "smiski-sunday",
+    "name": "Figurine Smiski Sunday phosphorescente en blind box",
+    "desc": "Figurine Smiski sur le thème des moments de détente du dimanche, avec des modèles à la guitare, au skateboard ou en pause au soleil. Blind box : 6 modèles + 1 secret, modèle aléatoire et doublons possibles. Les figurines sont phosphorescentes et brillent dans l’obscurité.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-sunday.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-sunday"
+  },
+  {
+    "id": "hippers-mofusand-shrimp-meow",
+    "name": "Figurine Hippers Mofusand Shrimp Meow en blind box",
+    "desc": "Mini-figurine décorative Mofusand Hippers : un petit chat déguisé en crevette, à accrocher sur le bord d’un objet. Blind box : 6 modèles + 1 secret, modèle aléatoire et doublons possibles.",
+    "price": "21,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/hippers-mofusand-shrimp-meow.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/hippers-mofusand-vol-2-shrimp-meow-series"
+  },
+  {
+    "id": "smiski-hippers",
+    "name": "Figurine Smiski Hippers phosphorescente en blind box",
+    "desc": "Mini-figurine Smiski Hippers à accrocher sur le bord d’un objet. Blind box : 6 modèles + 1 secret, modèle aléatoire et doublons possibles. Les figurines sont phosphorescentes et brillent dans l’obscurité.",
+    "price": "21,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-hippers.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-hippers"
   }
 ]
