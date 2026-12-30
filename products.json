@@ -2787,5 +2787,38 @@
     "status": "disponible",
     "type": "product",
     "livraison": "Expédition depuis la France généralement sous 1 à 2 jours ouvrés, jusqu’à 5 jours ouvrés en période de forte affluence, selon le fournisseur. Livraison offerte en France métropolitaine dès 100 € d’achat. Retour à demander sous 14 jours après réception, article non ouvert et dans son emballage d’origine."
+  },
+  {
+    "id": "patissticker-meringue-dogs",
+    "name": "Pâtissticker Meringue Dogs en blind box",
+    "desc": "Sticker en relief en forme de chien inspiré de la pâtisserie, parfumé à la vanille. La plaque magnétique incluse permet aussi de l’utiliser comme aimant. Blind box : 6 modèles à collectionner, modèle aléatoire.",
+    "price": "15,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/patissticker-meringue-dogs.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France."
+  },
+  {
+    "id": "smiski-birthday",
+    "name": "Figurine Smiski Birthday en blind box",
+    "desc": "Figurine Smiski sur le thème des anniversaires, pour les 10 ans de la marque. Blind box : 6 modèles + 1 secret, modèle aléatoire et doublons possibles. Les figurines brillent dans l’obscurité.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-birthday.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France."
+  },
+  {
+    "id": "sonny-angel-fleurs",
+    "name": "Figurine Sonny Angel Fleurs en blind box",
+    "desc": "Figurine Sonny Angel coiffée d’une fleur, parmi 12 variétés. Blind box : modèle choisi aléatoirement parmi ces 12 variétés, doublons possibles.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/sonny-angel-fleurs.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France."
   }
 ]
