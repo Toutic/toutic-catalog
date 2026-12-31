@@ -2856,5 +2856,41 @@
     "type": "product",
     "livraison": "Expédition depuis la France.",
     "source": "https://www.sonnyangel-france.com/products/smiski-hippers"
+  },
+  {
+    "id": "smiski-museum",
+    "name": "Figurine Smiski Museum en blind box",
+    "desc": "Figurines Smiski inspirées de célèbres œuvres d’art, avec des personnages qui prennent la pose dans des scènes de tableaux emblématiques. Blind box : 6 modèles + 1 secret, modèle aléatoire et doublons possibles.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-museum.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-serie-museum"
+  },
+  {
+    "id": "hippers-monchhichi-colors-wink",
+    "name": "Mini-figurines Hippers Monchhichi COLORS Wink Series en blind box",
+    "desc": "Mini-figurines décoratives de la collaboration Hippers Monchhichi, à accrocher sur un téléphone, un ordinateur ou un autre objet. Boîte surprise : 6 modèles classiques + 2 secrets, modèle aléatoire et doublons possibles.",
+    "price": "21,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/hippers-monchhichi-colors-wink.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/hippers-monchhichi-colors-wink-series"
+  },
+  {
+    "id": "sonny-angel-cuddly-bear-birthday",
+    "name": "Peluche Sonny Angel Cuddly Bear Birthday",
+    "desc": "Peluche Sonny Angel d’environ 20 × 28 × 18 cm, habillée d’un costume d’ours rose, avec bras et jambes ajustables. Elle tient un coussin cœur magnétique brodé “Happy Birthday”, est légèrement parfumée et livrée avec une carte message et un packaging spécial anniversaire. Pas de blind box.",
+    "price": "95,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/sonny-angel-cuddly-bear-birthday.png",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/sonny-angel-plush-collection-cuddly-bear-bday"
   }
 ]
