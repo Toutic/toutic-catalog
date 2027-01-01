@@ -2916,5 +2916,29 @@
     "type": "product",
     "livraison": "Expédition depuis la France.",
     "source": "https://www.sonnyangel-france.com/products/hippers-looking-back-1pcs"
+  },
+  {
+    "id": "smiski-moving",
+    "name": "Figurine Smiski Moving en blind box",
+    "desc": "Figurine Smiski sur le thème du déménagement, avec un personnage qui porte des cartons. Blind box : 6 modèles + 1 secret, modèle choisi au hasard, doublons possibles.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-moving.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-moving-1pcs"
+  },
+  {
+    "id": "smiski-exercises",
+    "name": "Figurine Smiski Exercising en blind box",
+    "desc": "Figurine Smiski sur le thème du sport : abdominaux, aérobic, équilibre, haltère, cerceau ou étirement. Blind box : 6 modèles + 1 secret, modèle choisi au hasard, doublons possibles.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-exercises.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-serie-exercises-1-pcs"
   }
 ]
