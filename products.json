@@ -2940,5 +2940,41 @@
     "type": "product",
     "livraison": "Expédition depuis la France.",
     "source": "https://www.sonnyangel-france.com/products/smiski-serie-exercises-1-pcs"
+  },
+  {
+    "id": "smiski-dressing",
+    "name": "Figurine Smiski Dressing en blind box",
+    "desc": "Figurine Smiski sur le thème des vêtements et du style. Blind box : 6 modèles + 1 secret, modèle choisi au hasard, doublons possibles.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-dressing.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-serie-dressing"
+  },
+  {
+    "id": "smiski-strap-serie-3",
+    "name": "Mini-figurine Smiski Strap série 3 phosphorescente",
+    "desc": "Mini-figurine Smiski de la série Strap 3, à accrocher à un sac ou à un accessoire grâce à son attache. La figurine et sa capsule sont phosphorescentes : elles absorbent la lumière et brillent dans l’obscurité. Collection de 6 modèles + 1 secret, capsule choisie au hasard, doublons possibles.",
+    "price": "15,99",
+    "cat": "Mode",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-strap-serie-3.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-strap-serie-3"
+  },
+  {
+    "id": "smiski-at-work",
+    "name": "Figurine Smiski At Work en blind box",
+    "desc": "Figurine Smiski de la série At Work, sur le thème du bureau et du travail. Blind box : 6 modèles + 1 secret, modèle choisi au hasard, doublons possibles.",
+    "price": "20,99",
+    "cat": "Déco",
+    "img": "https://raw.githubusercontent.com/toutic/toutic-catalog/main/img/smiski-at-work.jpg",
+    "status": "disponible",
+    "type": "product",
+    "livraison": "Expédition depuis la France.",
+    "source": "https://www.sonnyangel-france.com/products/smiski-serie-at-work-1-pcs"
   }
 ]
